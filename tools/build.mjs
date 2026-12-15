@@ -10,5 +10,10 @@ for(const d of controls){
   await mkdir('dist/'+d);
   for(const f of ['index.html',d+'.js','README.md','LICENSE'])await copyFile(d+'/'+f,'dist/'+d+'/'+f);
 }
+const guides=['AUTHORS.md','MAINTAINERS.md','PRIVACY.md','DISCLAIMER.md','QUICKSTART.md','COMPATIBILITY.md','SUPPORT.md','CODE_OF_CONDUCT.md',
+'docs/README.md','docs/INTEGRATION.md','docs/OPTICAL-CALCULATIONS.md','docs/PROJECT-CHECKLIST.md'];
+for(const guide of guides) await copyFile(guide,'dist/'+guide);
+await mkdir('dist/examples/studio-card',{recursive:true});
+for(const f of ['index.html','studio.css','studio.js'])await copyFile('examples/studio-card/'+f,'dist/examples/studio-card/'+f);
 await writeFile('dist/.nojekyll','');
 await writeFile('dist/version.json',JSON.stringify({version,sha})+'\n');
