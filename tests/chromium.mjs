@@ -100,6 +100,19 @@ try{
  for(const [slug,label,value,expected] of edits){const c=m.locator('iris-'+slug),f=c.getByLabel(label,{exact:true});await f.tap();await f.fill(value);assert.match(await c.getByRole('status').textContent(),expected)}
  assert.equal(await m.evaluate(()=>document.documentElement.scrollWidth),390);
  if(proof)await m.screenshot({path:join(proof,'gallery-390px-reduced.png'),fullPage:true});
+ assert.equal((await m.goto(base+'/examples/studio-card/')).status(),200);
+ const output=m.locator('#readout'),print=m.getByRole('button',{name:'Print studio card'});
+ await m.locator('iris-density-stack').getByLabel('Front filter (stops)',{exact:true}).waitFor();
+ assert.match(await output.textContent(),/Crop 1\.53×.*53\.7 mm.*5\.0 stops.*128\.0 ms/);
+ const active=m.locator('iris-crop-lens').getByLabel('Active width (mm)',{exact:true});
+ await active.fill('36');
+ assert.match(await output.textContent(),/Crop 1\.10×.*128\.0 ms/);
+ await active.fill('');
+ assert.match(await output.textContent(),/Enter valid framing inputs.*128\.0 ms/);
+ assert.equal(await print.isDisabled(),true);
+ await active.fill('23.5');
+ assert.equal(await print.isEnabled(),true);
+ assert.equal(await m.evaluate(()=>document.documentElement.scrollWidth),390);
  await ctx.close();assert.deepEqual(errors,[]);
- console.log('Chromium verified 11 routes, all nine optical render updates, true desktop/touch drag and hold, optical pressure/exposure/settle, keyboard and reduced motion.');
+ console.log('Chromium verified 12 routes, all nine optical render updates, true desktop/touch drag and hold, optical pressure/exposure/settle, keyboard and reduced motion.');
 }finally{await browser.close();server.close()}
