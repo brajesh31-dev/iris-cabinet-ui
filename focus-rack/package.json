@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/iris-cabinet-ui-focus-rack",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Focus rack by Iris Cabinet UI",
+  "exports": "./focus-rack.js",
+  "files": [
+    "focus-rack.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/iris-cabinet-ui.git"
+  },
+  "sideEffects": true
+}
