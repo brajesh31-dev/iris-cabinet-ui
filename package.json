@@ -1,0 +1,57 @@
+{
+  "name": "@brajesh31-dev/iris-cabinet-ui",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "description": "Original optical bench instruments in enamel, brass and cut glass.",
+  "exports": {
+    ".": "./iris-cabinet-ui.js",
+    "./exposure-dial": "./exposure-dial/exposure-dial.js",
+    "./view-cone": "./view-cone/view-cone.js",
+    "./crop-lens": "./crop-lens/crop-lens.js",
+    "./scan-plate": "./scan-plate/scan-plate.js",
+    "./light-proof": "./light-proof/light-proof.js",
+    "./density-stack": "./density-stack/density-stack.js",
+    "./focus-rack": "./focus-rack/focus-rack.js",
+    "./exposure-balance": "./exposure-balance/exposure-balance.js",
+    "./interval-register": "./interval-register/interval-register.js",
+    "./field-wedge": "./field-wedge/field-wedge.js"
+  },
+  "files": [
+    "iris-cabinet-ui.js",
+    "exposure-dial/exposure-dial.js",
+    "view-cone/view-cone.js",
+    "crop-lens/crop-lens.js",
+    "scan-plate/scan-plate.js",
+    "light-proof/light-proof.js",
+    "density-stack/density-stack.js",
+    "focus-rack/focus-rack.js",
+    "exposure-balance/exposure-balance.js",
+    "interval-register/interval-register.js",
+    "field-wedge/field-wedge.js",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/chromium.mjs",
+    "build": "node tools/build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/iris-cabinet-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/iris-cabinet-ui/",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
