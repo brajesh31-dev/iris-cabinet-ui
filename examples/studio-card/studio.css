@@ -1,0 +1,10 @@
+:root{color-scheme:light;font-family:system-ui,sans-serif;background:#f2ead8;color:#283c33}
+*{box-sizing:border-box}body{margin:0}main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,3.2rem)}
+header{max-width:43rem;margin-block-end:2rem}a{color:#234b3f}h1{font:clamp(2.8rem,8vw,5.4rem)/1 Georgia,serif;margin:.2em 0;letter-spacing:-.04em}h2{font:1.55rem Georgia,serif;margin:0 0 .75rem}
+p{line-height:1.55}.mark{text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;color:#675337;font-weight:700}.instruments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+section{min-width:0;background:#faf5e9;border:1px solid #a58c68;border-radius:.6rem;padding:clamp(.65rem,2.5vw,1.4rem);margin-block-end:1rem}
+output{display:block;padding:.7rem 0;font:clamp(1.1rem,4vw,1.8rem) Georgia,serif;line-height:1.35}
+button{padding:.65rem .85rem;border:1px solid #536d5d;border-radius:.3rem;background:#e1e9d9;font:inherit;color:#233c31;cursor:pointer}
+button:disabled{opacity:.65;cursor:default}:focus-visible{outline:2px solid #8a3c22;outline-offset:3px}
+@media(max-width:50rem){.instruments{grid-template-columns:1fr}}
+@media print{body,section{background:white;color:black}header>a,.instruments,button{display:none}}
