@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio card · Iris Cabinet UI</title>
+<link rel="stylesheet" href="./studio.css"><script type="module" src="./studio.js"></script>
+</head>
+<body><main>
+<header><a href="../../">Back to Iris Cabinet</a><p class="mark">Iris Cabinet / Studio Sheet 01</p>
+<h1>Studio card</h1><p>Plan a nominal frame and two-filter exposure using sample measurements. The framing and exposure models are independent; changing one does not silently alter the other.</p></header>
+<div class="instruments"><section aria-labelledby="framing"><h2 id="framing">Frame the scene</h2><iris-crop-lens></iris-crop-lens></section>
+<section aria-labelledby="filters"><h2 id="filters">Choose the filters</h2><iris-density-stack></iris-density-stack></section></div>
+<section aria-labelledby="card"><p class="mark">Printable notes</p><h2 id="card">Planning figures</h2>
+<output id="readout" role="status" aria-live="polite" aria-atomic="true">Preparing the studio card…</output>
+<p>This is a planning model, not a camera meter. Check actual exposure and framing before a shoot. Inputs are not stored or uploaded.</p>
+<button id="print" type="button" disabled>Print studio card</button></section>
+</main></body></html>
