@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/iris-cabinet-ui-crop-lens",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Crop lens by Iris Cabinet UI",
+  "exports": "./crop-lens.js",
+  "files": [
+    "crop-lens.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/iris-cabinet-ui.git"
+  },
+  "sideEffects": true
+}
