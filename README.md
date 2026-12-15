@@ -24,3 +24,9 @@ Run `python3 -m http.server 8000` and open `http://localhost:8000/`. The gallery
 Pack independently with `npm pack ./exposure-dial` (or another slug), then install the archive from a separate directory. Individual scope is `@brajesh31-dev/iris-cabinet-ui-{slug}`. For the umbrella `@brajesh31-dev/iris-cabinet-ui`, use `npm pack .`.
 
 Read [API](docs/API.md), [mechanics](docs/ARCHITECTURE.md), [accessibility](ACCESSIBILITY.md) and [verification](docs/VERIFICATION.md). Instrument graphics are illustrative, not color management, calibration, or a substitute for measuring actual optics. [Release gates](RELEASE.md) are distinct from local archives. [MIT](LICENSE), Brajesh Kumar.
+
+## Published use
+
+[Open the direct gallery](https://brajesh31-dev.github.io/iris-cabinet-ui/) · [Release assets](https://github.com/brajesh31-dev/iris-cabinet-ui/releases).
+
+Configure `@brajesh31-dev` for `https://npm.pkg.github.com` and authenticate locally. Install `@brajesh31-dev/iris-cabinet-ui@1.0.0` for the complete bench or install the scoped instrument named in the table. The tagged browser source works from a static server; the lamps, texture, glass and synthesized shutter sounds are self-contained. Do not check credentials into the project.
