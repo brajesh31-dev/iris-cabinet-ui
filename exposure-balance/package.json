@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/iris-cabinet-ui-exposure-balance",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Exposure balance by Iris Cabinet UI",
+  "exports": "./exposure-balance.js",
+  "files": [
+    "exposure-balance.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/iris-cabinet-ui.git"
+  },
+  "sideEffects": true
+}
