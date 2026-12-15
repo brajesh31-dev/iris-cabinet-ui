@@ -1,0 +1,6 @@
+# Iris Cabinet UI
+> Ten original optical and production instruments.
+- [API](docs/API.md)
+- [Mechanics](docs/ARCHITECTURE.md)
+- [Verification](docs/VERIFICATION.md)
+- [Accessibility](ACCESSIBILITY.md)
