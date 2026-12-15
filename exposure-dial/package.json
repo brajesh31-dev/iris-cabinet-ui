@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/iris-cabinet-ui-exposure-dial",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Exposure dial by Iris Cabinet UI",
+  "exports": "./exposure-dial.js",
+  "files": [
+    "exposure-dial.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/iris-cabinet-ui.git"
+  },
+  "sideEffects": true
+}
