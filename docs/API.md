@@ -1,0 +1,5 @@
+# API
+
+- `iris-exposure-dial`: `value` is a fresh object with draft opening and recorded opening in millimeters. Recorded is initially null. `iris-record` emits `{millimeters}` on commit. Hold cancellation doesn't emit. Reset clears the recording. Optional audio is locally synthesized, off by default, and explicitly enabled.
+- All nine other modules expose a copied input record as `value` and a pure standalone `calculate(record)`. The umbrella exports names such as `calculateViewCone` and `calculateFieldWedge`. Invalid or incomplete math returns null. A valid edit emits `iris-{slug}` with input and calculated fields. Events bubble and compose.
+- Field Wedge uses `null` far to represent infinity. Focus Rack returns marks in meters. Density Stack returns stops, percent transmission, and shutter milliseconds. Exposure Balance reports shutter milliseconds, exposure ratio and signed shutter stops. Interval Register reports total/on/idle in seconds. Display values are rounded; returned calculation values are not rounded except discrete raster size and display-model sRGB channels.
