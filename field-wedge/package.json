@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/iris-cabinet-ui-field-wedge",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Field wedge by Iris Cabinet UI",
+  "exports": "./field-wedge.js",
+  "files": [
+    "field-wedge.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/iris-cabinet-ui.git"
+  },
+  "sideEffects": true
+}
